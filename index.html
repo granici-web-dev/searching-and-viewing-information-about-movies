@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="menu">
+        <div class="filterContainer">
+          <div class="filterIcon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="searchFormContainer">
+          <form class="searchForm">
+            <input type="search" class="searchInput" placeholder="Search movie..." />
+            <input type="submit" class="searchBtn" value="Search" />
+          </form>
+          <a href="#" class="favourite">Favourites: <span class="favouriteCount">0</span></a>
+        </div>
+      </div>
+
+      <div class="mainContent">
+        <div class="filterInner">
+          <form class="filterForm">
+            <div class="genre">
+              <h3>Genre filter</h3>
+              <label class="dramaLabel">
+                <input type="checkbox" class="dramaInput" />
+                Drama
+              </label>
+              <label class="comedyLabel">
+                <input type="checkbox" class="comedyInput" />
+                Comedy
+              </label>
+              <label class="actionLabel">
+                <input type="checkbox" class="actionInput" />
+                Action
+              </label>
+              <label class="fantasyLabel">
+                <input type="checkbox" class="fantasyInput" />
+                Fantasy
+              </label>
+            </div>
+
+            <div class="yearFilter">
+              <h3>Year filter</h3>
+              <label class="yearFilterLabel">
+                Year from:
+                <input type="number" class="yearFilterInput" placeholder="1960" />
+              </label>
+              <label class="yearFilterLabel">
+                Year until:
+                <input type="number" class="yearFilterInput" placeholder="2026" />
+              </label>
+            </div>
+
+            <div class="ratingFilter">
+              <h3>Rating filter</h3>
+              <label class="ratingFilterLabel">
+                Rating from:
+                <input type="number" class="ratingFilterInput" placeholder="0" />
+              </label>
+              <label class="ratingFilterLabel">
+                Rating until:
+                <input type="number" class="ratingFilterInput" placeholder="10" />
+              </label>
+            </div>
+
+            <input type="reset" class="resetBtn" value="Reset filter" />
+          </form>
+        </div>
+
+        <div class="moviesInner">
+          <div class="containerMovie">
+            <div class="posterImg">
+              <img
+                src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg"
+                alt="poster"
+              />
+            </div>
+            <div class="movieContent">
+              <div class="movieTop">
+                <div class="movieRating">
+                  <span class="movieRatingIcon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="size-6"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                        clip-rule="evenodd"
+                      />
+                    </svg>
+                  </span>
+                  <p class="movieRatingStat">9.3</p>
+                </div>
+                <div class="movieAddFavourite">
+                  <span class="movieFabouriteIcon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="size-6"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"
+                      />
+                    </svg>
+                  </span>
+                  <a href="#" class="movieFavouriteTitle">Favourite</a>
+                </div>
+              </div>
+              <div class="movieTitle">Inception</div>
+              <p class="movieDescription">A thief who steals corporate secrets</p>
+              <div class="movieInfo">
+                <p class="movieYear">2010</p>
+                <p class="movieRuntime">148 min</p>
+              </div>
+              <div class="movieGenre">
+                <p href="#">Action</p>
+                <p href="#">Adventure</p>
+                <p href="#">Sci-Fi</p>
+              </div>
+            </div>
+            <div class="movieDetails">
+              <button class="movieDetailsBtn">Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL MOVIE DETAILS-->
+    <div class="modalOverlay hidden">
+      <div class="modal">
+        <div class="modalTop">
+          <div class="modalTopPoster">
+            <img
+              src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg"
+              alt=""
+            />
+          </div>
+          <div class="modalContent">
+            <div class="modalContentTitle">Inception</div>
+            <div class="modalContentInfo">
+              <p class="movieYear">2010</p>
+              <p class="movieRuntime">148 min</p>
+            </div>
+            <div class="modalContentGenre">
+              <p href="#">Action</p>
+              <p href="#">Adventure</p>
+              <p href="#">Sci-Fi</p>
+            </div>
+            <div class="modalContentRating">
+              <div class="movieRating">
+                <span class="movieRatingIcon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="size-6"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </span>
+                <p class="movieRatingStat">9.3</p>
+              </div>
+            </div>
+            <div class="modalContentDesctiption">
+              A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn
+              between following his orders and protecting the world he feels is his home.
+            </div>
+            <div class="modalContentDirector"><span>Director: </span>Christopher Nolan</div>
+            <div class="modalContentStars">
+              <span>Stars: </span>Leonardo DiCaprio, Joseph Gordon-Levitt, Ellen Page
+            </div>
+            <div class="modalContentButtons">
+              <a
+                href="https://www.youtube.com/watch?v=YoHD9XEInc0"
+                class="modalContentButtonsTrailer"
+                target="_blank"
+                >Trailer</a
+              >
+              <button class="modalContentButtonsBack">Back</button>
+            </div>
+          </div>
+
+          <div class="modalClose">
+            <div class="modalCloseIcon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL FAVOURITES MOVIES-->
+    <div class="modalFavouriteOverlay hidden">
+      <div class="modal">
+        <div class="modalFavouriteClose">
+          <div class="modalCloseIcon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="modalFavouriteContentList">
+          <div class="modalFavouriteContentLeft">
+            <div class="modalFavouriteContent">
+              <div class="modalTopPoster">
+                <img
+                  src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="modalFavouriteInfos">
+                <div class="modalFavouriteTitle">Inception</div>
+                <div class="modalContentInfo">
+                  <p class="movieYear">2010</p>
+                  <p class="movieRuntime">148 min</p>
+                </div>
+
+                <div class="modalContentRating">
+                  <div class="movieRating">
+                    <span class="movieRatingIcon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="size-6"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                          clip-rule="evenodd"
+                        />
+                      </svg>
+                    </span>
+                    <p class="movieRatingStat">9.3</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modalFavouriteDelete">
+            <div class="modalFavouriteDeleteIcon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="/scripts/script.js"></script>
+</html>

@@ -1,0 +1,408 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.menu {
+  padding: 24px;
+  background-color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  position: fixed;
+  width: 100%;
+}
+
+.searchFormContainer {
+  display: flex;
+  gap: 24px;
+  justify-content: end;
+  align-items: center;
+}
+
+.searchInput {
+  min-width: 350px;
+}
+
+.favourite {
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+}
+
+.searchInput {
+  padding: 8px;
+}
+
+.searchBtn {
+  padding: 8px 16px;
+  background-color: #ff3d00;
+  border: 2px solid #ff3d00;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.searchBtn:hover {
+  background-color: #b32c03;
+  border: 2px solid #b32c03;
+}
+
+.mainContent {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.filterIcon {
+  width: 32px;
+  height: 32px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filterIcon:hover {
+  color: #ff3d00;
+}
+
+.filterInner {
+  position: fixed;
+  top: 80px;        /* высота menu */
+  left: 0;
+  bottom: 0;
+
+  width: 300px;
+  background-color: #000;
+  color: #fff;
+  padding: 24px;
+
+  overflow-y: auto; /* если фильтров станет много */
+}
+
+
+.filterForm {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.genre,
+.yearFilter,
+ .ratingFilter{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 18px;
+}
+
+.yearFilterInput,
+.ratingFilterInput {
+  padding: 8px;
+}
+
+.genre > h3,
+.yearFilter > h3,
+.ratingFilter > h3 {
+  color: #ff3d00;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+
+label {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+  input {
+    max-width: 100px;
+  }
+}
+
+.yearFilterInput::placeholder {
+  font-size: 18px;
+}
+
+.resetBtn {
+  padding: 12px 16px;
+  background-color: #ff3d00;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.resetBtn:hover {
+  background-color: #b32c03;
+}
+
+.moviesInner {
+  margin-left: 300px; /* ширина filterInner */
+  margin-top: 96px;
+  padding: 16px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+
+.containerMovie {
+  background-color: #efefef;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.movieTop {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.movieRating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.movieRatingIcon {
+  width: 24px;
+  color: #F5C517;
+}
+
+.movieRatingStat {
+  font-size: 18px;
+  color: grey;
+}
+
+.movieAddFavourite {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.movieFabouriteIcon {
+  width: 24px;
+  color: #0E63BE;
+  cursor: pointer;
+}
+
+.movieFavouriteTitle {
+  font-size: 18px;
+  color: #0E63BE;
+  text-decoration: none;
+}
+
+.movieTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.movieDescription {
+  margin-top: 8px;
+}
+
+.movieGenre {
+  display: flex;
+  gap: 8px;
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: grey;
+}
+
+.movieInfo {
+  margin: 20px 0;
+  display: flex;
+  gap: 16px;
+  color: grey;
+  font-size: 18px;
+}
+
+.movieDetailsBtn {
+  padding: 12px 16px;
+  width: 100%;
+  border: 2px solid #ff3d00;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.movieDetailsBtn:hover {
+  background-color: #ff3d00;
+  color: #fff;
+}
+
+/* MODAL MOVIES DETAILS*/
+
+.modalOverlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  max-width: 850px;
+  width: 100%;
+}
+
+.modalTop {
+  display: flex;
+  gap: 24px;
+}
+
+.modalContentTitle {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.modalContentInfo {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+  color: grey;
+}
+
+.modalContentGenre {
+  display: flex;
+  gap: 8px;
+  color: grey;
+  margin-bottom: 8px;
+}
+
+.modalContentDesctiption {
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 150%;
+}
+
+.modalContentDirector {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.modalContentDirector > span,
+.modalContentStars > span {
+  color: grey;
+}
+
+.modalContentButtons {
+  margin-top: 32px;
+}
+
+.modalContentButtonsTrailer {
+  background-color: #ff3d00;
+  color: #fff;
+  margin-right: 8px;
+  padding: 12px 48px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.modalContentButtonsTrailer:hover {
+  background-color: #b32c03;
+}
+
+.modalContentButtonsBack {
+  padding: 12px 48px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.modalContentButtonsBack:hover {
+  background-color: #e3e3e3;
+}
+
+.modalCloseIcon {
+  width: 32px;
+  cursor: pointer;
+}
+
+
+
+/* MODAL FAVOURITES MOVIES*/
+
+.modalFavouriteOverlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalFavouriteClose {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.modalFavouriteContentList {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(237, 237, 237);
+  padding: 8px 24px 8px 8px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.modalFavouriteContent {
+  gap: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.modalTopPoster > img {
+  width: 100px;
+  border-radius: 4px;
+}
+
+.modalFavouriteTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.modalFavouriteDeleteIcon {
+  width: 24px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
